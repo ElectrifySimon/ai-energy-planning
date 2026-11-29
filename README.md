@@ -62,5 +62,3 @@ The code is MIT. The article text is IRENA material, reproduced here with the ot
 ## Status
 
 Text as of 26 November 2026.
-
-
