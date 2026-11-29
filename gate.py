@@ -28,7 +28,7 @@ subprocess.run([
     "--template-placeholder", "Passphrase",
     "--template-color-primary", "#0073AB",
     "--template-color-secondary", "#04101a",
-], cwd=ROOT, check=True)
+], cwd=ROOT, check=True, env={**os.environ, "npm_config_loglevel": "silent"})
 
 src = ROOT / "dist" / "index.plain.html"
 html = src.read_text()
