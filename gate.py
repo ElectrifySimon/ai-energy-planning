@@ -1,9 +1,23 @@
 #!/usr/bin/env python3
 """Encrypt index.plain.html with Staticrypt and repaint the gate screen."""
-import subprocess, pathlib, shutil, sys
+import os, pathlib, secrets, subprocess, sys
 
 ROOT = pathlib.Path(__file__).parent
-PASS = "epw"
+
+# The passphrase is never stored in the repository. Set EPW_PASSPHRASE in the
+# environment, or keep it in .passphrase next to this script (gitignored).
+def read_pass() -> str:
+    value = os.environ.get("EPW_PASSPHRASE", "").strip()
+    if value:
+        return value
+    f = ROOT / ".passphrase"
+    if f.exists():
+        value = f.read_text().strip()
+        if value:
+            return value
+    sys.exit("EPW_PASSPHRASE is not set and .passphrase is missing. Refusing to gate with an empty passphrase.")
+
+PASS = read_pass()
 
 subprocess.run([
     "npx", "--yes", "staticrypt", "index.plain.html", "-d", "dist",
