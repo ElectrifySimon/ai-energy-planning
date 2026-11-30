@@ -38,7 +38,7 @@ SKIN = """
 <style>
 .staticrypt-html, body.staticrypt-body{background:#04101a !important;}
 body.staticrypt-body{
-  font-family:Inter,system-ui,sans-serif;
+  font-family:Roboto,system-ui,sans-serif;
   display:flex !important;flex-direction:column;justify-content:center;align-items:center;min-height:100svh;margin:0 !important;padding:0 !important;
   background:
     radial-gradient(70% 55% at 72% 12%, rgba(0,115,171,.30), transparent 62%),
@@ -47,7 +47,7 @@ body.staticrypt-body{
 .staticrypt-page{width:100% !important;max-width:520px !important;padding:0 28px !important;margin:0 auto !important;position:static !important;top:auto !important;box-sizing:border-box}
 .staticrypt-page::before{
   margin-top:0;
-  content:"IRENA";display:block;font-family:Montserrat,sans-serif;font-weight:700;
+  content:"IRENA";display:block;font-family:Roboto,sans-serif;font-weight:700;
   font-size:13px;letter-spacing:.22em;color:#fff;margin:0 0 44px;
 }
 
@@ -57,7 +57,7 @@ body.staticrypt-body{
   max-width:none !important;margin:0 !important;padding:0 !important;text-align:left !important;
 }
 .staticrypt-title{
-  font-family:Montserrat,sans-serif !important;font-weight:600 !important;color:#fff !important;
+  font-family:Roboto,sans-serif !important;font-weight:600 !important;color:#fff !important;
   font-size:clamp(26px,3.4vw,34px) !important;line-height:1.15 !important;letter-spacing:-.01em;
   margin:0 0 14px !important;
 }
@@ -75,12 +75,12 @@ input::placeholder{color:#7f9aab !important}
 .staticrypt-form *{text-align:left}
 .staticrypt-decrypt-button{
   background:#0073AB !important;border:0 !important;border-radius:0 !important;color:#fff !important;
-  font-family:Inter,sans-serif !important;font-size:11.5px !important;font-weight:600 !important;
-  letter-spacing:.16em !important;text-transform:uppercase !important;padding:16px 22px !important;
+  font-family:Roboto,sans-serif !important;font-size:14px !important;font-weight:600 !important;
+  letter-spacing:0 !important;text-transform:none !important;padding:16px 22px !important;
   margin-top:26px !important;width:100% !important;cursor:pointer;transition:background .25s ease;
 }
 .staticrypt-decrypt-button:hover{background:#0088c9 !important}
-.staticrypt-error{color:#f0a97a !important;font-size:13px !important;margin-top:14px !important}
+.staticrypt-error{color:#f0a97a !important;font-size:14px !important;margin-top:14px !important}
 .staticrypt-toggle-visibility{filter:invert(1) opacity(.55)}
 </style>
 """
