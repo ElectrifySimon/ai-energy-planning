@@ -294,7 +294,7 @@ page = f"""<!DOCTYPE html>
 <meta property="og:title" content="AI in energy planning: closing the delivery gap">
 <meta property="og:description" content="Where AI shortens the planning work, and why governance decides whether the gain holds.">
 <meta property="og:type" content="article">
-<link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/roboto.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="vendor/islands.css">
 <style>{CSS}</style>

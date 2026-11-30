@@ -1,4 +1,2 @@
-@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(inter-400.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(inter-600.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(montserrat-600.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-style:normal;font-weight:700;font-display:swap;src:url(montserrat-700.woff2) format('woff2')}
+/* Roboto, variable weight, latin subset, self-hosted. One family, one file. */
+@font-face{font-family:'Roboto';font-style:normal;font-weight:100 900;font-display:swap;src:url(roboto.woff2) format('woff2')}
